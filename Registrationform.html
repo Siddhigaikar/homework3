@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+    margin:0;
+    padding:0;
+    }
+    body{
+    background-image: url("https://cdn.pixabay.com/photo/2022/08/08/19/36/landscape-7373484_1280.jpg");
+    background-size: cover;      
+    background-position: center;  
+    background-repeat: no-repeat;
+    min-height: 100vh;            
+    }
+
+    form{
+    width:40%;
+    margin:auto;
+    margin-top:50px;
+    padding:20px;
+    }
+
+    input, select{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:2px solid black;
+    border-radius:8px;
+    }
+
+    button{
+    width:100%;
+    padding:10px;
+    border:2px solid black;
+    border-radius:8px;
+    background-color: lightblue;
+    }
+
+    label{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    text-transform: uppercase;
+    }
+
+    button:hover{
+    background-color: lightgreen;
+    }
+
+    button:hover{
+    cursor: pointer;
+    }
+
+    </style>
+    
+
+
+</head>
+<body>
+    <center><h1>Student Registration Form</h1></center>
+    <form action="Registrationform.html">
+
+<label>Full Name</label>
+<input type="text" required>
+
+<label>Email</label>
+<input type="email" required>
+
+<label>Password</label>
+<input type="password" required>
+
+<label>Confirm Password</label>
+<input type="password" required>
+
+<label>Age</label>
+<input type="number" required>
+
+<label>Course</label>
+
+<select required>
+
+<option>Select Course</option>
+<option>BSc IT</option>
+<option>BCA</option>
+<option>BCom</option>
+<option>BBA</option>
+
+</select>
+
+
+
+<button type="submit">
+Register
+</button>
+
+</form>
+</body>
+</html>

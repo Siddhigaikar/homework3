@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        video{
+           height: auto;
+           width: 100%;
+        }
+        .land{
+            display: block;
+        }
+        .potrait{
+            display:none;
+        }
+        @media(orientation: portrait){
+            .land{
+                display:none;
+            }
+            .potrait{
+                display: block;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <video src="land.mp4" autoplay  muted class="land"></video>
+    <video src="potrait.mp4" autoplay loop muted class="potrait"></video>
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+
+
+.box{
+    width:80px;
+    height:80px;
+    margin:10px;
+    background-color: lightblue;
+    border:2px solid black;
+    text-align:center;
+    line-height:80px;
+    font-weight:bold;
+}
+
+
+
+.container1{
+    display:flex;
+    flex-direction:row;
+}
+
+.container2{
+    display:flex;
+    flex-direction:column;
+}
+
+.container3{
+    display:flex;
+    flex-direction:row-reverse;
+}
+
+
+
+.container4{
+    display:flex;
+    flex-wrap:nowrap;
+}
+
+.container5{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+
+
+.container6{
+    display:flex;
+    justify-content:flex-start;
+}
+
+.container7{
+    display:flex;
+    justify-content:flex-end;
+}
+
+.container8{
+    display:flex;
+    justify-content:center;
+}
+
+.container9{
+    display:flex;
+    justify-content:space-between;
+}
+
+.container10{
+    display:flex;
+    justify-content:space-around;
+}
+
+
+
+.container11{
+    display:flex;
+    height:200px;
+    align-items:flex-start;
+}
+
+.container12{
+    display:flex;
+    height:200px;
+    align-items:center;
+}
+
+.container13{
+    display:flex;
+    height:200px;
+    align-items:flex-end;
+}
+
+.container14{
+    display:flex;
+    height:200px;
+    align-items:stretch;
+}
+
+
+
+.container15{
+    display:flex;
+}
+
+.box-basis{
+    flex-basis:150px;
+}
+
+
+
+.container16{
+    display:flex;
+}
+
+.grow1{
+    flex-grow:1;
+}
+
+.grow2{
+    flex-grow:2;
+}
+
+</style>
+</head>
+<body>
+    <h2>Flex Direction: Row</h2>
+<div class="container1" style="background-color:rgb(51, 249, 12);">
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+<div class="box">D</div>
+</div>
+
+<h2>Flex Direction: Column</h2>
+<div class="container2" style="background-color:rgb(51, 249, 12);">
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+<div class="box">D</div>
+</div>
+
+<h2>Flex Direction: Row Reverse</h2>
+<div class="container3" style="background-color:rgb(51, 249, 12);">
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+<div class="box">D</div>
+</div>
+
+<h2>Flex Wrap: No Wrap</h2>
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+<div class="box">D</div>
+</div>
+
+<h2>Flex Wrap: Wrap</h2>
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+<div class="box">D</div>
+<div class="box">E</div>
+<div class="box">F</div>
+</div>
+
+<h2>Justify Content: Flex Start</h2>
+<div class="container6" style="background-color:rgb(51, 249, 12);">
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+<div class="box">D</div>
+</div>
+
+<h2>Justify Content: Flex End</h2>
+<div class="container7" style="background-color:rgb(51, 249, 12);">
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+<div class="box">D</div>
+</div>
+
+<h2>Justify Content: Center</h2>
+<div class="container8" style="background-color:rgb(51, 249, 12);">
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+<div class="box">D</div>
+</div>
+
+<h2>Justify Content: Space Between</h2>
+<div class="container9" style="background-color:rgb(51, 249, 12);">
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+<div class="box">D</div>
+</div>
+
+<h2>Justify Content: Space Around</h2>
+<div class="container10" style="background-color:rgb(51, 249, 12);">
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+<div class="box">D</div>
+</div>
+
+<h2>Align Items: Flex Start</h2>
+<div class="container11" style="background-color:rgb(51, 249, 12);">
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+<div class="box">D</div>
+</div>
+
+<h2>Align Items: Center</h2>
+<div class="container12" style="background-color:rgb(51, 249, 12);">
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+<div class="box">D</div>
+</div>
+
+<h2>Align Items: Flex End</h2>
+<div class="container13" style="background-color:rgb(51, 249, 12);">
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+<div class="box">D</div>
+</div>
+
+<h2>Align Items: Stretch</h2>
+<div class="container14" style="background-color:rgb(51, 249, 12);">
+<div class="box">A</div>
+<div class="box">B</div>
+<div class="box">C</div>
+<div class="box">D</div>
+</div>
+
+<h2>Flex Basis</h2>
+<div class="container15" style="background-color:rgb(51, 249, 12);">
+<div class="box box-basis">A</div>
+<div class="box box-basis">B</div>
+<div class="box box-basis">C</div>
+</div>
+
+<h2>Flex Grow</h2>
+<div class="container16" style="background-color:rgb(51, 249, 12);">
+<div class="box grow1">A</div>
+<div class="box grow2">B</div>
+<div class="box grow1">C</div>
+</div>
+
+</body>
+</html>

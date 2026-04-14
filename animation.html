@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background: linear-gradient(250deg,rgb(227, 129, 227),rgb(125, 188, 231),pink,rgb(236, 198, 126),rgb(228, 135, 135),rgb(241, 241, 132),rgb(116, 199, 137));
+            background-size: 600%,600%;
+            animation: gradient 7s ease infinite;
+        }
+        @keyframes gradient {
+            0%,100%{
+                background-position: 0% 50%;
+
+            }
+            50%{
+                background-position: 50%;
+            }
+            
+        }
+
+        .container{
+            max-width: 100%;
+            margin-top: 20px;
+            margin: auto;
+            box-shadow: 8px 8px 32px black;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        table{
+            padding: 20px;
+            margin:10px;
+            width: 100%;
+            text-align: center;
+            border-radius: 10px;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        td,th{
+           padding: 10px;
+        }
+
+        tbody tr:nth-child(even){
+            background-color: rgb(0, 229, 255);
+        }
+        thead th{
+            background-color: rgb(169, 96, 237);
+        }
+
+        td::before{
+            content: "📌";
+        }
+        th::before{
+            content: "⭐";
+        }
+      tbody td:hover{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        background-color: blanchedalmond;
+        transition: transform 3s ease ;
+        /*transform: rotateX(360deg);*/
+        /*transform: translate(20px,20px);*/
+        /*transform: scale(1.2px);*/
+        border-radius: 10px;
+        transform: perspective(150px)rotateY(360deg);
+
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <table>
+        <thead>
+          <th>Id</th>
+          <th>Name</th>
+          <th>Salary</th>
+          <th>Age</th>
+          <th>Designation</th>
+          </thead>
+          <tbody>
+            <tr>
+                <td>1</td>
+                <td>Sam Wilson</td>
+                <td>45000</td>
+                <td>30</td>
+                <td>Developer</td>
+            </tr>
+             <tr>
+                <td>1</td>
+                <td>Sam Wilson</td>
+                <td>45000</td>
+                <td>30</td>
+                <td>Developer</td>
+            </tr>
+             <tr>
+                <td>1</td>
+                <td>Sam Wilson</td>
+                <td>45000</td>
+                <td>30</td>
+                <td>Developer</td>
+            </tr>
+             <tr>
+                <td>1</td>
+                <td>Sam Wilson</td>
+                <td>45000</td>
+                <td>30</td>
+                <td>Developer</td>
+            </tr>
+             <tr>
+                <td>1</td>
+                <td>Sam Wilson</td>
+                <td>45000</td>
+                <td>30</td>
+                <td>Developer</td>
+            </tr>
+             <tr>
+                <td>1</td>
+                <td>Sam Wilson</td>
+                <td>45000</td>
+                <td>30</td>
+                <td>Developer</td>
+            </tr>
+             <tr>
+                <td>1</td>
+                <td>Sam Wilson</td>
+                <td>45000</td>
+                <td>30</td>
+                <td>Developer</td>
+            </tr>
+          </tbody>
+      </table>
+    </div>
+  </body>
+</html>

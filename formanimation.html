@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Document</title>
+
+<style>
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: linear-gradient(
+    250deg,
+    rgb(227,129,227),
+    rgb(125,188,231),
+    pink,
+    rgb(236,198,126),
+    rgb(228,135,135),
+    rgb(241,241,132),
+    rgb(116,199,137)
+    );
+
+    background-size: 600%,600%;
+    animation: gradient 7s ease infinite;
+}
+
+@keyframes gradient {
+
+0%,100%{
+background-position: 0% 50%;
+}
+
+50%{
+background-position: 50%;
+}
+
+}
+
+
+
+.container{
+
+max-width: 100%;
+margin-top: 20px;
+margin: auto;
+
+box-shadow: 8px 8px 32px black;
+
+padding: 20px;
+
+border-radius: 10px;
+
+}
+
+
+form{
+
+padding: 20px;
+margin:10px;
+width: 100%;
+text-align: left;
+
+}
+
+label{
+
+font-weight: bold;
+display:block;
+margin-top:10px;
+
+}
+
+input, select{
+
+width:100%;
+padding:10px;
+margin-top:5px;
+border-radius:10px;
+border:1px solid black;
+
+}
+
+
+button{
+
+margin-top:15px;
+padding:10px;
+width:100%;
+
+background-color: rgb(169, 96, 237);
+
+border-radius:10px;
+
+font-weight:bold;
+
+}
+
+button:hover{
+
+font-family:'Franklin Gothic Medium','Arial Narrow',Arial,sans-serif;
+
+background-color: blanchedalmond;
+
+transition: transform 3s ease;
+
+border-radius: 10px;
+
+transform: perspective(150px)rotateY(360deg);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<form action="formanimation.html">
+
+<h2 align="center">Student Registration Form</h2>
+
+<label>Full Name</label>
+<input type="text">
+
+<label>Email</label>
+<input type="email">
+
+<label>Password</label>
+<input type="password">
+
+<label>Confirm Password</label>
+<input type="password">
+
+<label>Age</label>
+<input type="number">
+
+<label>Course</label>
+
+<select>
+
+<option>Select Course</option>
+<option>BSc IT</option>
+<option>BCA</option>
+<option>BCom</option>
+<option>BBA</option>
+
+</select>
+
+<button type="submit">
+Register
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

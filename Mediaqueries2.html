@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .container{
+    display:flex;
+    }
+
+   .box{
+    flex:1;
+    padding:20px;
+    border:2px solid black;
+    }
+
+    @media (max-width:600px){
+
+   .container{
+    flex-direction:column;
+    }
+
+   }
+   </style>
+</head>
+<body>
+    <div class="container">
+
+   <div class="box">
+   <h3>Left Section</h3>
+   <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At et quidem magni ipsam quam officia, error vel dignissimos omnis non cum quae, quisquam fugiat, nam iste molestias possimus debitis aliquam!</p>
+   </div>
+
+   <div class="box">
+   <h3>Right Section</h3>
+   <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Id ipsam corrupti rem repellendus! Dolore alias maiores similique libero repellat provident facilis nostrum, animi accusamus iusto debitis sit architecto sapiente quod.</p>
+   </div>
+
+</div>
+
+
+
+</body>
+</html>
